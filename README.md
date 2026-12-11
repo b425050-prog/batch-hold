@@ -2,7 +2,7 @@
 
 Code Relay 5.0 Round 1 prototype for Tech-Overflow, Web2 Agentic AI × TrueFoundry, Data & Decision Automation.
 
-[Watch the live demo](demo/batch-hold-demo.mp4) · [Pitch deck](docs/pitch-deck.pdf) · [Agent Card](docs/AgentCard_Tech-Overflow.pdf)
+[Download the 2:05 live demo MP4](https://raw.githubusercontent.com/b425050-prog/batch-hold/main/demo/batch-hold-demo.mp4) · [Pitch deck](docs/pitch-deck.pdf) · [Agent Card](docs/AgentCard_Tech-Overflow.pdf)
 
 Team Tech-Overflow, IIIT Bhubaneswar. Garvit Pahuja is the team lead and Satyam Dhal is the team member.
 

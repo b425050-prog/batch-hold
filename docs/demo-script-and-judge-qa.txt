@@ -57,6 +57,6 @@ SUBMISSION DETAILS
 Round 1 uses the completed pitch PDF and one-page Agent Card PDF. The public prototype repository and 2:05 recording are linked on slide 8.
 
 Public repository  https://github.com/b425050-prog/batch-hold
-Live demo  https://github.com/b425050-prog/batch-hold/blob/main/demo/batch-hold-demo.mp4
+Live demo  https://raw.githubusercontent.com/b425050-prog/batch-hold/main/demo/batch-hold-demo.mp4
 
 The public project copy includes team names and roles. The organizer's pitch PDF carries the registration contact details.
