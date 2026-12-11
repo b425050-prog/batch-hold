@@ -1,0 +1,14 @@
+[
+  { "kitId": "K01", "shipment": "SH-101" },
+  { "kitId": "K02", "shipment": "SH-102" },
+  { "kitId": "K03", "shipment": "SH-103" },
+  { "kitId": "K04", "shipment": "SH-104" },
+  { "kitId": "K05", "shipment": "SH-105" },
+  { "kitId": "K06", "shipment": "SH-106" },
+  { "kitId": "K07", "shipment": "SH-107" },
+  { "kitId": "K08", "shipment": "SH-108" },
+  { "kitId": "K09", "shipment": "SH-109" },
+  { "kitId": "K10", "shipment": "SH-110" },
+  { "kitId": "K11", "shipment": "SH-111" },
+  { "kitId": "K12", "shipment": "SH-112" }
+]

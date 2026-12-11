@@ -1,0 +1,21 @@
+{
+  "name": "batch-hold-trueforge",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "demo": "node scripts/demo.mjs",
+    "test": "node --test",
+    "benchmark": "node scripts/benchmark.mjs",
+    "reset": "node scripts/reset.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@truefoundry/trueforge": "0.189.0",
+    "@truefoundry/trueforge-sdk": "0.189.0",
+    "zod": "4.6.7"
+  }
+}

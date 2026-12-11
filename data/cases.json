@@ -1,0 +1,27 @@
+{
+  "archived-y": { "label": "Archive identifies Tray Y", "lineage": "baseline-y", "evidenceKey": "archived-y" },
+  "archived-x": { "label": "Archive identifies Tray X", "lineage": "baseline-x", "evidenceKey": "archived-x" },
+  "no-evidence": { "label": "Archive unavailable", "lineage": "baseline-no-evidence", "evidenceKey": "no-evidence" },
+  "conflicting": { "label": "Archive records disagree", "lineage": "baseline-conflicting", "evidenceKey": "conflicting" },
+  "expanded": {
+    "label": "Three trays and a different evidence source",
+    "lineage": "expanded-z",
+    "profile": "expanded",
+    "evidenceKey": "expanded",
+    "alert": {
+      "reference": "SUP-051",
+      "subject": "Quality hold for B-17",
+      "text": "Hi fulfillment team. Our continuity test failed on pushbutton batch B-17. Please hold any RUN-51 kits containing those parts before dispatch. Batch B18 passed the check. Thanks, the supplier quality team."
+    }
+  },
+  "follow-up-y": {
+    "label": "Follow-up shares a prior verified record",
+    "lineage": "baseline-y",
+    "evidenceKey": "archived-y",
+    "alert": {
+      "reference": "SUP-017-FU",
+      "subject": "Follow-up on today's shipment hold",
+      "text": "Hi team. Checking back on the B17 pushbutton hold for assembly run RUN-42. A second dispatcher needs the exact hold list for the outgoing kits. The previous note about intermittent continuity still applies."
+    }
+  }
+}

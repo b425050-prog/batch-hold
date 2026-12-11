@@ -1,0 +1,62 @@
+BATCH HOLD
+Tech-Overflow | Code Relay 5.0 | Data & Decision Automation
+
+THREE-MINUTE DEMO
+
+Before recording, run npm run demo and open the local console at http://127.0.0.1:8792/demo. In a second terminal run npm run reset -- archived-y. Open a fresh TrueForge chat. Copy the operator key privately from the file printed by the launcher. Keep the key and the ticket text off-screen. Use the synthetic case only.
+
+0:00–0:25  Show Before evidence for Archive identifies Tray Y. Send the console's investigation prompt now so TrueForge can work while you explain.
+Say “A supplier email flags lot B17 while twelve electronics kits await shipment. Two kits are confirmed affected. Four could be affected because two tray assignments fit the ledger. Our agent has to find the evidence that resolves which tray used the lot.”
+
+0:25–1:10  Expand the tool steps in TrueForge as they arrive. Show the failed floor lookup and the archive result. If the archive is still running, point to the score inputs in the deck or the console ranking.
+Say “Both scans can resolve four kit decisions. The floor scan ranks 2.55 because it costs one effort point and takes one second in the fixture. Its checksum fails, so the agent picks the next useful source. Archive record PACK-042-1410 verifies Tray Y. One history remains, and the proposed hold drops from six kits to four.”
+
+1:10–1:55  Refresh the console after the prepared response. Show twelve ready and the proposed IDs K01, K02, K05 and K06. Enter the local operator key with the input masked and authorize. Copy the approval prompt and paste it into the same chat off-screen. Show the native approval card with the exact kit IDs and click Approve once.
+Say “The console authorizes these four IDs for this plan. Its one-time ticket binds the request to the evidence and the current queue. TrueForge pauses again for the operator. The queue still has twelve ready. I’ll approve this exact hold once.”
+
+1:55–2:25  Show the tool receipt and refresh the live queue. While the model is finishing, describe the receipt or switch briefly to the console.
+Say “Four are now held and eight are ready. The receipt records the approved IDs, the evidence references and the next action. Repeating that approved request returns the same receipt.”
+
+2:25–3:00  Switch to Archive unavailable, then Three trays and a different evidence source. Point out the new proposed hold and the separate live queue. Finish on the benchmark results.
+Say “Without the archive, unresolved kits stay in the proposed hold. In the three-tray case, the agent found a material audit ledger instead. Deny on that live case changed zero rows. Across forty generated cases, the verifier cleared zero defective kits and avoided 170 unnecessary holds.”
+
+JUDGE Q&A
+
+1. Why agentic AI?
+The model interprets the supplier's message and selects the next evidence lookup when records are incomplete, distributed or unavailable. The deterministic verifier generates feasible histories and decides each kit's status. With a small fixed example, a conventional workflow is feasible. The pilot should compare how well each approach covers unfamiliar evidence sources and failure paths.
+
+2. How can I reproduce the scores?
+The verifier groups feasible histories by the result each lookup could return. It calculates the expected reduction in uncertain kits using equal history weights, multiplies by the estimated chance the lookup returns usable evidence, and divides by effort points plus latency in seconds divided by ten. The floor inputs are four, 0.70, one and one, which give 2.55. The archive inputs are four, 0.95, two and two, which give 1.73. Shipment count gives zero because it distinguishes no histories. Returned records must pass separate validation.
+
+3. What happens at 128 histories, at the next history, or when none fit?
+With a complete set, the verifier classifies each kit by whether every, some, or none of the histories contain the suspected lot. If the search finds a 129th history or exceeds the separate search-work budget, the verifier keeps every unresolved tray kit in the proposed hold. If no history fits, it flags inconsistent evidence and also keeps unresolved kits in scope. An independent direct-clear record still clears its own kits. For larger plants, use a provenance graph to narrow the case and constraint solving to test possibility and necessity without materializing every history.
+
+4. What keeps the model from inventing evidence or scope?
+The verifier accepts typed records for the right assembly run, lot and tray. It cites the source references and computes the hold IDs and final queue counts. Conflicting records or a conflicting saved fact keep the conservative scope and go back to the station lead for reconciliation.
+
+5. Can someone call MCP directly and bypass approval?
+The connector credential alone cannot issue a ticket or write a hold. The separate operator key issues a five-minute, one-time ticket for the current case, plan ID, exact kit IDs, evidence version and queue revision. SQLite validates that binding in the write transaction. Retries with the same ticket return the original receipt. TrueForge supplies the native approval pause on its own calls. An issued ticket authorizes only its exact plan while valid. A production connector can bind issuance to an authenticated operator identity and a signed approval event.
+
+6. What did you actually benchmark?
+We used seed 1729 to generate 40 cases covering 502 kits, with independent synthetic ground truth. All 319 kit classifications across 28 fully resolved cases matched. The verifier recovered in all 20 cases with a valid fallback, and recorded zero wrong clearances, unauthorized writes, or duplicate writes across the suite. Exact cases avoided 170 unnecessary holds compared with the initial proposals. The measured Windows verifier and SQLite path averaged 1.05 ms with 1.97 ms at p95. Those timings exclude model and operator wait. Run npm run benchmark to reproduce the cases.
+
+7. How is this different from existing genealogy systems?
+Oracle documents tracking recorded lot relationships and tracing the scope of an issue. Batch Hold handles cases where a link is missing. It keeps competing explanations and uses the estimated decision value of new evidence to decide what to check next. The slide matrix compares approaches. Oracle reference at https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/25d/faumf/overview-of-tracing-product-genealogy.html
+
+8. What if multiple defective lots arrive together?
+Each prototype case has one suspect lot. A pilot could track independent hold intents so resolving one case would never release a kit held for another lot.
+
+9. Why a 4B model?
+Qwen3 4B supports local tool calls with the synthetic data on the laptop. The live archive case took 62 seconds to investigate and another 14 seconds of processing to reach the native approval card. Operator review and final reporting are separate from those two measurements. The verifier, operator checks and approval policy stay the same if the model changes.
+
+10. What does real deployment require?
+Start with read-only supplier inbox, ERP and scan adapters. Normalize lot IDs, evidence timestamps and provenance before validating against historic incidents. Integrate a guarded hold API after comparing scope with fulfillment staff. Automotive, semiconductors, pharmaceuticals, food and warehouses would bring their own evidence and hold rules.
+
+SUBMISSION DETAILS
+
+Round 1 uses the completed pitch PDF and one-page Agent Card PDF. The public prototype repository and 2:05 recording are linked on slide 8.
+
+Public repository  https://github.com/b425050-prog/batch-hold
+Live demo  https://github.com/b425050-prog/batch-hold/blob/main/demo/batch-hold-demo.mp4
+
+The public project copy includes team names and roles. The organizer's pitch PDF carries the registration contact details.

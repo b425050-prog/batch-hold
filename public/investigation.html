@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Batch Hold Investigation</title>
+  <link rel="stylesheet" href="/investigation.css">
+  <script type="module" src="/investigation.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">TECH-OVERFLOW / CODE RELAY 5.0</p>
+      <h1>Batch Hold Investigation</h1>
+      <p>Choose a synthetic evidence scenario and see which shipment decisions it resolves.</p>
+    </header>
+    <div class="toolbar">
+      <label for="case">Evidence scenario</label>
+      <select id="case" aria-label="Evidence scenario"></select>
+      <button id="copy" type="button">Copy TrueForge prompt</button>
+      <a id="agent" target="_blank" rel="noopener">Open TrueForge</a>
+    </div>
+    <section aria-labelledby="scope-heading">
+      <div class="section-header">
+        <div><h2 id="scope-heading">Shipment decisions</h2><p id="summary"></p></div>
+        <div class="segmented" aria-label="Evidence stage">
+          <button type="button" id="before" aria-pressed="false">Before evidence</button>
+          <button type="button" id="after" aria-pressed="true">Evidence preview</button>
+        </div>
+      </div>
+      <div id="metrics" class="metrics"></div>
+      <ul id="kits" class="kits" aria-label="Kit decisions"></ul>
+      <p id="proposal" class="proposal"></p>
+    </section>
+    <div class="panels">
+      <section aria-labelledby="ranking-heading">
+        <h2 id="ranking-heading">Evidence ranking</h2>
+        <p>Reliability estimates the chance that a lookup returns usable evidence.</p>
+        <table>
+          <thead><tr><th scope="col">Source</th><th scope="col">Resolved</th><th scope="col">Score</th></tr></thead>
+          <tbody id="ranking"></tbody>
+        </table>
+      </section>
+      <section aria-labelledby="queue-heading">
+        <div class="section-header">
+          <h2 id="queue-heading">Live TrueForge queue</h2>
+          <button id="refresh" type="button">Refresh</button>
+        </div>
+        <p id="queue" aria-live="polite"></p>
+        <ul id="trace" aria-label="Observed evidence trace"></ul>
+      </section>
+    </div>
+    <section aria-labelledby="approval-heading">
+      <h2 id="approval-heading">Operator authorization</h2>
+      <p id="live-plan" aria-live="polite">Refresh the live queue to check for a prepared hold.</p>
+      <form id="authorize" autocomplete="off" hidden>
+        <label for="operator-key">Local operator key</label>
+        <div class="form-controls">
+          <input id="operator-key" type="password" required autocomplete="off">
+          <button id="issue" type="submit">Authorize this plan</button>
+        </div>
+      </form>
+      <button id="copy-approval" type="button" hidden>Copy approval prompt</button>
+      <p id="approval-status" role="status"></p>
+      <textarea id="manual-approval" aria-label="Approval prompt" rows="4" readonly hidden></textarea>
+    </section>
+    <p id="notice" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

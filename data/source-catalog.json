@@ -1,0 +1,6 @@
+{
+  "floor_scan": { "label": "Floor barcode scan", "effect": "lot_locations", "effort": 1, "latencySeconds": 1, "reliability": 0.7 },
+  "station_archive": { "label": "Packing station archive", "effect": "lot_locations", "effort": 2, "latencySeconds": 2, "reliability": 0.95 },
+  "audit_ledger": { "label": "Material audit ledger", "effect": "lot_locations", "effort": 3, "latencySeconds": 2, "reliability": 0.9 },
+  "shipment_count": { "label": "Shipment count", "effect": "manifest_count", "effort": 1, "latencySeconds": 1, "reliability": 1 }
+}

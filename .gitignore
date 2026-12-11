@@ -1,0 +1,8 @@
+node_modules/
+.batch-hold/
+.batch-hold-review-qa/
+.batch-hold-v3-qa/
+*.gguf
+*.sqlite*
+*.log
+.env

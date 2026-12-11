@@ -1,0 +1,22 @@
+{
+  "archived-y": {
+    "floor_scan": { "status": "unreadable", "ref": "FLOOR-042", "detail": "The returned barcode failed its checksum. No batch link was recovered." },
+    "station_archive": { "status": "verified", "ref": "PACK-042-1410", "run": "RUN-42", "tray": "Y", "lot": "B17" }
+  },
+  "archived-x": {
+    "floor_scan": { "status": "unreadable", "ref": "FLOOR-042", "detail": "The returned barcode failed its checksum. No batch link was recovered." },
+    "station_archive": { "status": "verified", "ref": "PACK-042-1411", "run": "RUN-42", "tray": "X", "lot": "B17" }
+  },
+  "no-evidence": {
+    "floor_scan": { "status": "unreadable", "ref": "FLOOR-042", "detail": "The returned barcode failed its checksum." },
+    "station_archive": { "status": "missing", "ref": "PACK-042", "detail": "No archived tray scan was found for RUN-42." }
+  },
+  "conflicting": {
+    "floor_scan": { "status": "unreadable", "ref": "FLOOR-042", "detail": "The returned barcode failed its checksum." },
+    "station_archive": { "status": "conflicting", "ref": "PACK-042-DUP", "run": "RUN-42", "lot": "B17", "trayClaims": ["X", "Y"], "detail": "Two archive records assign the same batch to different trays." }
+  },
+  "expanded": {
+    "floor_scan": { "status": "unreadable", "ref": "FLOOR-051", "detail": "The returned barcode failed its checksum." },
+    "audit_ledger": { "status": "verified", "ref": "AUDIT-051-Z", "run": "RUN-51", "tray": "Z", "lot": "B17" }
+  }
+}

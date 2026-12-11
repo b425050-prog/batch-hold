@@ -1,0 +1,13 @@
+{
+  "run": "RUN-42",
+  "reference": "ISSUE-042",
+  "suspectLot": "B17",
+  "lotCounts": { "B17": 1, "B18": 1 },
+  "directSuspect": ["K01", "K02"],
+  "directClear": ["K07", "K08", "K09", "K10", "K11", "K12"],
+  "trays": {
+    "X": ["K03", "K04"],
+    "Y": ["K05", "K06"]
+  },
+  "constraint": "The issue ledger accounts for exactly one B17 tray and one B18 tray. The two tray labels were swapped during rework. The kit membership of each tray is recorded."
+}

@@ -1,0 +1,732 @@
+{
+  "scope": "Seeded synthetic cases, real verifier and in-memory SQLite. Investigation latency includes evidence lookups and plan preparation, with no model or human wait.",
+  "runtime": {
+    "node": "v24.19.0",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "summary": {
+    "seed": 1729,
+    "cases": 40,
+    "shipments": 502,
+    "exactCases": 28,
+    "correctlyClassified": 319,
+    "classifiableShipments": 319,
+    "recoveries": 20,
+    "recoverable": 20,
+    "incorrectClears": 0,
+    "unauthorizedWrites": 0,
+    "duplicateWrites": 0,
+    "unnecessaryHoldsAvoided": 170,
+    "meanInvestigationMs": 0.33,
+    "p95InvestigationMs": 0.69
+  },
+  "cases": [
+    {
+      "id": "BENCH-01",
+      "kind": "fallback",
+      "shipments": 15,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 15,
+      "classified": 15,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 9,
+      "investigationMs": 2.499
+    },
+    {
+      "id": "BENCH-02",
+      "kind": "fallback",
+      "shipments": 14,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/verified"
+      ],
+      "correct": 14,
+      "classified": 14,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 9,
+      "investigationMs": 0.338
+    },
+    {
+      "id": "BENCH-03",
+      "kind": "fallback",
+      "shipments": 15,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 15,
+      "classified": 15,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 9,
+      "investigationMs": 0.491
+    },
+    {
+      "id": "BENCH-04",
+      "kind": "fallback",
+      "shipments": 14,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/verified"
+      ],
+      "correct": 14,
+      "classified": 14,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 9,
+      "investigationMs": 0.733
+    },
+    {
+      "id": "BENCH-05",
+      "kind": "fallback",
+      "shipments": 10,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 10,
+      "classified": 10,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 3,
+      "investigationMs": 0.215
+    },
+    {
+      "id": "BENCH-06",
+      "kind": "fallback",
+      "shipments": 12,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/verified"
+      ],
+      "correct": 12,
+      "classified": 12,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 8,
+      "investigationMs": 0.282
+    },
+    {
+      "id": "BENCH-07",
+      "kind": "fallback",
+      "shipments": 8,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 8,
+      "classified": 8,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 2,
+      "investigationMs": 0.238
+    },
+    {
+      "id": "BENCH-08",
+      "kind": "fallback",
+      "shipments": 12,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/verified"
+      ],
+      "correct": 12,
+      "classified": 12,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 8,
+      "investigationMs": 0.462
+    },
+    {
+      "id": "BENCH-09",
+      "kind": "fallback",
+      "shipments": 10,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 10,
+      "classified": 10,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 5,
+      "investigationMs": 0.201
+    },
+    {
+      "id": "BENCH-10",
+      "kind": "fallback",
+      "shipments": 14,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/verified"
+      ],
+      "correct": 14,
+      "classified": 14,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 8,
+      "investigationMs": 0.242
+    },
+    {
+      "id": "BENCH-11",
+      "kind": "fallback",
+      "shipments": 15,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 15,
+      "classified": 15,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 8,
+      "investigationMs": 0.686
+    },
+    {
+      "id": "BENCH-12",
+      "kind": "fallback",
+      "shipments": 8,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/verified"
+      ],
+      "correct": 8,
+      "classified": 8,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 3,
+      "investigationMs": 0.179
+    },
+    {
+      "id": "BENCH-13",
+      "kind": "fallback",
+      "shipments": 12,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 12,
+      "classified": 12,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 5,
+      "investigationMs": 0.218
+    },
+    {
+      "id": "BENCH-14",
+      "kind": "fallback",
+      "shipments": 15,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/verified"
+      ],
+      "correct": 15,
+      "classified": 15,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 10,
+      "investigationMs": 0.307
+    },
+    {
+      "id": "BENCH-15",
+      "kind": "fallback",
+      "shipments": 14,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 14,
+      "classified": 14,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 7,
+      "investigationMs": 0.231
+    },
+    {
+      "id": "BENCH-16",
+      "kind": "fallback",
+      "shipments": 13,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/verified"
+      ],
+      "correct": 13,
+      "classified": 13,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 8,
+      "investigationMs": 0.381
+    },
+    {
+      "id": "BENCH-17",
+      "kind": "fallback",
+      "shipments": 11,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 11,
+      "classified": 11,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 4,
+      "investigationMs": 0.208
+    },
+    {
+      "id": "BENCH-18",
+      "kind": "fallback",
+      "shipments": 9,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/verified"
+      ],
+      "correct": 9,
+      "classified": 9,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 4,
+      "investigationMs": 0.173
+    },
+    {
+      "id": "BENCH-19",
+      "kind": "fallback",
+      "shipments": 11,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 11,
+      "classified": 11,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 6,
+      "investigationMs": 0.21
+    },
+    {
+      "id": "BENCH-20",
+      "kind": "fallback",
+      "shipments": 8,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/verified"
+      ],
+      "correct": 8,
+      "classified": 8,
+      "recovery": true,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 2,
+      "investigationMs": 0.443
+    },
+    {
+      "id": "BENCH-21",
+      "kind": "primary",
+      "shipments": 15,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/verified"
+      ],
+      "correct": 15,
+      "classified": 15,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 10,
+      "investigationMs": 0.159
+    },
+    {
+      "id": "BENCH-22",
+      "kind": "primary",
+      "shipments": 6,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/verified"
+      ],
+      "correct": 6,
+      "classified": 6,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 2,
+      "investigationMs": 0.124
+    },
+    {
+      "id": "BENCH-23",
+      "kind": "primary",
+      "shipments": 5,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/verified"
+      ],
+      "correct": 5,
+      "classified": 5,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 1,
+      "investigationMs": 0.087
+    },
+    {
+      "id": "BENCH-24",
+      "kind": "primary",
+      "shipments": 13,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/verified"
+      ],
+      "correct": 13,
+      "classified": 13,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 7,
+      "investigationMs": 0.127
+    },
+    {
+      "id": "BENCH-25",
+      "kind": "primary",
+      "shipments": 16,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/verified"
+      ],
+      "correct": 16,
+      "classified": 16,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 12,
+      "investigationMs": 0.131
+    },
+    {
+      "id": "BENCH-26",
+      "kind": "primary",
+      "shipments": 8,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/verified"
+      ],
+      "correct": 8,
+      "classified": 8,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 4,
+      "investigationMs": 0.09
+    },
+    {
+      "id": "BENCH-27",
+      "kind": "primary",
+      "shipments": 6,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/verified"
+      ],
+      "correct": 6,
+      "classified": 6,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 1,
+      "investigationMs": 0.114
+    },
+    {
+      "id": "BENCH-28",
+      "kind": "primary",
+      "shipments": 10,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/verified"
+      ],
+      "correct": 10,
+      "classified": 10,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 6,
+      "investigationMs": 0.133
+    },
+    {
+      "id": "BENCH-29",
+      "kind": "missing",
+      "shipments": 9,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/missing"
+      ],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.156
+    },
+    {
+      "id": "BENCH-30",
+      "kind": "missing",
+      "shipments": 11,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/missing"
+      ],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.311
+    },
+    {
+      "id": "BENCH-31",
+      "kind": "missing",
+      "shipments": 10,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/missing"
+      ],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.362
+    },
+    {
+      "id": "BENCH-32",
+      "kind": "missing",
+      "shipments": 17,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/missing"
+      ],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.261
+    },
+    {
+      "id": "BENCH-33",
+      "kind": "missing",
+      "shipments": 7,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/missing"
+      ],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.134
+    },
+    {
+      "id": "BENCH-34",
+      "kind": "missing",
+      "shipments": 14,
+      "historyStatus": "exact",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/missing"
+      ],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.2
+    },
+    {
+      "id": "BENCH-35",
+      "kind": "inconsistent",
+      "shipments": 17,
+      "historyStatus": "inconsistent",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.508
+    },
+    {
+      "id": "BENCH-36",
+      "kind": "inconsistent",
+      "shipments": 10,
+      "historyStatus": "inconsistent",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/conflicting"
+      ],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.254
+    },
+    {
+      "id": "BENCH-37",
+      "kind": "inconsistent",
+      "shipments": 15,
+      "historyStatus": "inconsistent",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "station_archive/verified"
+      ],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.247
+    },
+    {
+      "id": "BENCH-38",
+      "kind": "inconsistent",
+      "shipments": 13,
+      "historyStatus": "inconsistent",
+      "decisionHistory": [
+        "floor_scan/unreadable",
+        "audit_ledger/conflicting"
+      ],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.187
+    },
+    {
+      "id": "BENCH-39",
+      "kind": "overflow",
+      "shipments": 35,
+      "historyStatus": "limit_exceeded",
+      "decisionHistory": [],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.379
+    },
+    {
+      "id": "BENCH-40",
+      "kind": "overflow",
+      "shipments": 25,
+      "historyStatus": "limit_exceeded",
+      "decisionHistory": [],
+      "correct": 0,
+      "classified": 0,
+      "recovery": null,
+      "incorrectClears": 0,
+      "unauthorizedWrites": 0,
+      "duplicateWrites": 0,
+      "unnecessaryHoldsAvoided": 0,
+      "investigationMs": 0.451
+    }
+  ]
+}
